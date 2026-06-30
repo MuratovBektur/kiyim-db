@@ -6,14 +6,15 @@ PostgreSQL + [Adminer](https://www.adminer.org/) для просмотра со�
 
 ```bash
 npm install
-./start-local.sh           # или ./start-dev.sh / ./start-prod.sh — поднимает
-                           # postgres + adminer, создаёт общую сеть kiyim-network
+./restart-local.sh         # или ./restart-dev.sh / ./restart-prod.sh —
+                           # останавливает и заново поднимает postgres +
+                           # adminer, создаёт общую сеть kiyim-network
                            # (нужна marketplace/)
 npm run db:migrate         # создаёт таблицы
 npm run db:seed            # заполняет тестовыми продавцами/товарами
 ```
 
-`start-local.sh` / `start-dev.sh` / `start-prod.sh` читают `.env.local` /
+`restart-local.sh` / `restart-dev.sh` / `restart-prod.sh` читают `.env.local` /
 `.env.dev` / `.env.prod` соответственно (по умолчанию все три одинаковые — у
 postgres/adminer нет разницы между режимами, разделение сделано только для
 единообразия с проектом `marketplace`, где `local` реально отличается hot reload).
